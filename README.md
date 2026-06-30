@@ -13,7 +13,7 @@ If you do not agree with this policy, please do not use the app.
 
 DoseBox is a medication reminder application that helps you track your medications, dosing schedules, intake history, and stock levels. The app is operated by the DoseBox developer ("the Developer").
 
-**Contact:** knyshbohdan44@gmail.com
+**Contact:** datasten77gmail.com
 
 ---
 
@@ -136,7 +136,7 @@ We may update this Privacy Policy from time to time. Changes will be reflected b
 
 If you have questions or concerns about this Privacy Policy or your data, contact:
 
-**Email:** datasten44@gmail.com
+**Email:** datasten77@gmail.com
 
 ---
 
